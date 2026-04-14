@@ -1,0 +1,8 @@
+{
+  "name": "SIE - Sistema de Inspeção de Elevadores",
+  "description": "Sistema profissional para gestão técnica de inspeções de elevadores, registros fotográficos e emissão de relatórios em conformidade com as normas NBR.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
